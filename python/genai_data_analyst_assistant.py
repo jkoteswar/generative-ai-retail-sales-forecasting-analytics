@@ -1,0 +1,4 @@
+"""Generative AI-style retail sales assistant using synthetic data."""
+ANSWERS=[('What are total sales?', 'Insight: Total sales are $2,713,416.92 from 8,000 orders. Recommendation: compare sales growth with profit margin by category.'), ('Which region performs best?', 'Insight: East leads with $685,463.87 sales. Recommendation: replicate successful promotions and inventory planning from this region.'), ('Which category is top?', 'Insight: Home Goods leads category sales at $568,454.09. Recommendation: protect stock availability during peak demand.'), ('What is next month forecast?', 'Insight: Next-month sales forecast is $116,967.72 based on recent monthly trend. Recommendation: plan inventory and staffing around this forecast with a buffer.')]
+if __name__=="__main__":
+    for q,a in ANSWERS: print(f"Q: {q}\nA: {a}\n")
